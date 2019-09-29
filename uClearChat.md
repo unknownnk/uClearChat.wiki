@@ -20,7 +20,7 @@ The plugin is completly free and frequently updated. The plugin was built for **
 4. If you're using a permissions manager like GroupManager, LuckPerms or PermissionsEX you may want to setup the permissions. By default, the admin permission is _uclearchat.admin_. You can see below what it does and what other permissions you can use.
 5. Start using the plugin — let your staff know you added a new plugin and teach them to use it.
 
-### Usage
+### Usage, Commands and Permissions
 The plugin is very easy to use. In fact, all you have to do is to write in-game /cc help. This command will show you what commands do you have. The following list will help you understand the commands, their required permissions and what they do:
 ***
 
